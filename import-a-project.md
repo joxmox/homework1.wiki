@@ -9,4 +9,6 @@ You may enter a name of choice in the field **Project name**. but it should prob
 If you go back to the C/C++ perspective the newly created project should appear in the Project Explorer.
 
 There are several things you probably want to do right now:
-* 
+* [[Convert the project to a C++ project|make project a c project]]
+* [[Fix compiler settings for C++14]]
+* [[Fix resolution of C++14 features in source code]]
