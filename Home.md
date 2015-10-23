@@ -1,7 +1,8 @@
 ##Welcome to the Wave4 wiki
 
 ###Common tasks
-* [[Clone a GitHub repo and import the project there|import repo]]
+* [[Clone a GitHub repository|clone repository]]
+* [[Import project from repository|import project]]
 
 ###Common problems
 * [[WTF?! My Eclipse project just dissapeared|missing cproject file]]
