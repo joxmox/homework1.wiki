@@ -1,10 +1,12 @@
-If you pull from the repository and the `.cproject` disappears the project will no longer be treated as a C++ project and several functions no longer work.
+### Symptom :angry:
+Your project is not considered a C++ project. Several functions you are used to in Eclipse no longer work as they should. 
 
-Solution:
-Right click the project and select "New" -> "Convert to a C/C++ project (Adds C/C++ Nature)"
 
-If this does not help:
-Even though the project is now a C++ project its not a CDT project and some functions still not work.
+### Reason :open_mouth: 
+Most likely you have just imported the project after cloning the repository. The project is currently a _General Project_ and has to be promoted to a C/C++ project.
 
-Solution:
-Copy a .cproject file from another project 
+More unlikely the `.cproject` for your project is gone. This could happen if the file was previously accidentally pushed and then deleted. Once you pull the file will vanish.
+
+
+### Solution :smiley:
+Right click the project and select **_New ->Convert to a C/C++ project (Adds C/C++ Nature)_**. This will allow you to work with your project as a C++ project again
