@@ -2,7 +2,7 @@
 
 ###Common tasks
 * [[Clone a GitHub repository|clone repository]]
-* [[Import project from repository|import project]]
+* [[Import cloned project from repository|import a project]]
 
 ###Common problems
 * [[WTF?! My Eclipse project just dissapeared|missing cproject file]]
