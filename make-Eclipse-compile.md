@@ -13,4 +13,4 @@ Now uncheck the box **Use global provider shared between projects** and then cli
 
 Finally, in the field **Command to get compiler specs** squeeze in **-std=c++14** just before **"${INPUTS}"**. Click **OK**.
 
-Now right click the project and select **Index -> Rebuild**. The rebuild takes a few seconds and you can watch the progress in the bottom right corner of the main Eclipse window. Once it's complete the ticks should have gone!
+Now right click the project again and select **Index -> Rebuild**. The rebuild takes a few seconds and you can watch the progress in the bottom right corner of the main Eclipse window. Once it's complete the ticks should have gone!
