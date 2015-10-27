@@ -1,6 +1,7 @@
 ##Welcome to the Wave4 wiki
 
 ###Common tasks
+* [[Install Git addition to Eclipse|install egit]]
 * [[Clone a GitHub repository|clone repository]]
 * [[Import cloned project from repository|import a project]]
 
