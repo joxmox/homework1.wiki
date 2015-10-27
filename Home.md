@@ -4,6 +4,7 @@
 * [[Install Git addition to Eclipse|install egit]]
 * [[Clone a GitHub repository|clone repository]]
 * [[Import cloned project from repository|import a project]]
+* [[How to run VirtualBox connected to SebNet?|connect to sebnet]]
 
 ###Common problems
 * [[WTF?! My Eclipse project just dissapeared|missing cproject file]]
